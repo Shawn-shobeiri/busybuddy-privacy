@@ -1,14 +1,13 @@
-# Linkd Status Privacy Policy
+# Synctatus Privacy Policy
 
-This repository contains the privacy policy for the Linkd Status mobile application.
+This repository contains the privacy policy for the Synctatus mobile application.
 
 **View the privacy policy:** [https://shawn-shobeiri.github.io/busybuddy-privacy/](https://shawn-shobeiri.github.io/busybuddy-privacy/)
 
-## About Linkd Status
+## About Synctatus
 
-Linkd Status helps you coordinate availability with your partner seamlessly by sharing meeting status and scheduling busy times.
+Synctatus helps you coordinate availability with your partner seamlessly by sharing meeting status and scheduling busy times.
 
 ## Contact
 
 For privacy-related questions, please contact: shawn.shobeiri87@gmail.com
-
